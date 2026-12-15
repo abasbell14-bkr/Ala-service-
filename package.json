@@ -1,5 +1,15 @@
+
 {
   "scripts": {
-    "build": "echo Build started"
-  }
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "@supabase/supabase-js": "latest"
+  },
+  "devDependencies": {}
 }
+
