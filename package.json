@@ -1,5 +1,8 @@
 
 {
+  "name": "ala-service",
+  "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "build": "vite build"
   },
@@ -9,7 +12,5 @@
     "react": "latest",
     "react-dom": "latest",
     "@supabase/supabase-js": "latest"
-  },
-  "devDependencies": {}
+  }
 }
-
